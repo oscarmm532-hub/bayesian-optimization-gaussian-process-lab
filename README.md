@@ -2,7 +2,7 @@
 
 A from-scratch black-box optimization lab built with **Python**, **NumPy**, **SciPy**, **Matplotlib**, and **Streamlit** that models expensive multimodal objectives using **Cholesky-stabilized Gaussian Processes** (**RBF** and **Matérn 5/2** kernels), compares **Expected Improvement (EI)**, **Upper Confidence Bound (UCB)**, and **Probability of Improvement (PI)** acquisition strategies, and benchmarks simple regret against **Random Search**.
 
-🚀 **Live Demo:** [Try the Bayesian Optimization & GP Lab Here](TU_ENLACE_DE_STREAMLIT)
+🚀 **Live Demo:** [Try the Bayesian Optimization & GP Lab Here](https://oscar-bo-gp-lab.streamlit.app/)
 
 ## Modular Bayesian Optimization Architecture
 ```mermaid
