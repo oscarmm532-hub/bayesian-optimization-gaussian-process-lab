@@ -83,4 +83,4 @@ with col_gp:
 
   ax_top.plot(xg, res["y_true"], color="#111827", linestyle="--", linewidth=1.6, label="True Objective f(x)")
   ax_top.plot(xg, mu, color="#2563eb", linewidth=2.2, label="GP Posterior Mean μ(x)")
-  ax_top.fill_between(xg, mu - 1.96 * sig,
+ax_top.fill_between(xg, mu - 1.96 * sig, mu + 1.96 * sig, color="#2563eb", alpha=0.18, label="95% Confidence Band")
